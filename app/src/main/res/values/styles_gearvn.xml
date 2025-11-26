@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GearVN Industrial Gaming Button Styles -->
+    
+    <!-- Primary Red Button - Main Action (Mua Ngay, Thêm Giỏ Hàng) -->
+    <style name="Button.GearVN.Primary" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_gearvn_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    
+    <!-- Secondary Black Button - Alternative Actions -->
+    <style name="Button.GearVN.Secondary" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_gearvn_secondary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    
+    <!-- Outline Button - Subtle Actions -->
+    <style name="Button.GearVN.Outline" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_gearvn_outline</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+    <!-- Small Button - Compact Actions -->
+    <style name="Button.GearVN.Small" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_gearvn_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-bold</item>
+    </style>
+    
+    <!-- GearVN Card Styles -->
+    <style name="Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/colorSurface</item>
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+    
+    <style name="Card.GearVN" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/colorSurface</item>
+        <item name="cardCornerRadius">4dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardUseCompatPadding">true</item>
+    </style>
+    
+    <style name="Card.GearVN.Product">
+        <item name="cardCornerRadius">2dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+    
+    <!-- GearVN Text Styles -->
+    <style name="Text.GearVN.Heading1" parent="android:Widget.TextView">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    
+    <style name="Text.GearVN.Heading2" parent="android:Widget.TextView">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    
+    <style name="Text.GearVN.ProductName" parent="android:Widget.TextView">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    
+    <style name="Text.GearVN.Price" parent="android:Widget.TextView">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_price</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    
+    <style name="Text.GearVN.PriceOld" parent="android:Widget.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    
+    <style name="Text.GearVN.Discount" parent="android:Widget.TextView">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    
+    <style name="Text.GearVN.Body" parent="android:Widget.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+    
+    <!-- GearVN Badge Styles -->
+    <style name="Badge.GearVN.Discount" parent="android:Widget.TextView">
+        <item name="android:background">@drawable/badge_discount</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    
+    <style name="Badge.GearVN.New" parent="android:Widget.TextView">
+        <item name="android:background">@drawable/badge_new</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    
+    <!-- GearVN EditText Styles -->
+    <style name="EditText.GearVN" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/edittext_gearvn</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    
+    <!-- GearVN Toolbar Style -->
+    <style name="Toolbar.GearVN" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/colorSecondary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    
+</resources>

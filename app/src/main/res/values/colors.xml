@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_trans">#80FFFFFF</color>
+
+    <!-- GearVN Industrial Gaming Theme -->
+    <!-- Primary: GearVN Red - Bold & Powerful -->
+    <color name="colorPrimary">#D71822</color>
+    <color name="primary">#D71822</color>
+    <color name="red_primary">#D71822</color>
+    <color name="red_dark">#B01018</color>
+    <color name="red_light">#E84954</color>
+    <color name="red_accent">#FF2030</color>
+    
+    <!-- Secondary: Industrial Black -->
+    <color name="colorSecondary">#111111</color>
+    <color name="secondary">#111111</color>
+    <color name="black_matte">#111111</color>
+    <color name="black_industrial">#1A1A1A</color>
+    
+    <!-- Background System -->
+    <color name="colorBackground">#F0F0F0</color>
+    <color name="background">#F0F0F0</color>
+    <color name="background_light_gray">#F5F5F5</color>
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    
+    <!-- Surface: Card & Product Backgrounds -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <!-- Discount & Special Offers -->
+    <color name="colorDiscount">#FF0000</color>
+    <color name="discount_red">#FF0000</color>
+    <color name="hot_deal">#FF4500</color>
+    
+    <!-- Industrial Gray Palette -->
+    <color name="gray">#808080</color>
+    <color name="gray_industrial_dark">#2A2A2A</color>
+    <color name="gray_industrial">#505050</color>
+    <color name="gray_medium">#808080</color>
+    <color name="gray_light">#CCCCCC</color>
+    <color name="gray_ultralight">#E8E8E8</color>
+    
+    <!-- Text Colors - Bold Industrial Style -->
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#505050</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_price">#D71822</color>
+    <color name="text_discount">#FF0000</color>
+    
+    <!-- UI Elements -->
+    <color name="divider">#D0D0D0</color>
+    <color name="border_light">#E0E0E0</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Status Colors - Industrial Strong -->
+    <color name="success">#00A86B</color>
+    <color name="warning">#FF8C00</color>
+    <color name="error">#D71822</color>
+    <color name="info">#0066CC</color>
+    
+    <!-- Order Status Colors -->
+    <color name="status_pending">#FF8C00</color>
+    <color name="status_confirmed">#0066CC</color>
+    <color name="status_shipping">#8B4513</color>
+    <color name="status_delivered">#00A86B</color>
+    <color name="status_cancelled">#D71822</color>
+    
+    <!-- Additional GearVN Colors -->
+    <color name="badge_new">#00A86B</color>
+    <color name="badge_bestseller">#FFD700</color>
+    <color name="rating_star">#FFC107</color>
+    
+    <!-- Launcher Icon Background -->
+    <color name="ic_launcher_background">#111111</color>
+    
+    <!-- Legacy Gaming Neon Colors (kept for existing components) -->
+    <color name="neon_cyan">#00FFF0</color>
+    <color name="neon_magenta">#FF006E</color>
+    <color name="neon_purple">#8B00FF</color>
+    <color name="neon_yellow">#FFD700</color>
+    <color name="neon_green">#00FF41</color>
+    <color name="neon_blue">#0080FF</color>
+    
+    <!-- Gaming Dark Theme (kept for existing components) -->
+    <color name="gaming_black">#0A0A0A</color>
+    <color name="gaming_dark">#1A1A2E</color>
+    <color name="gaming_dark_surface">#16213E</color>
+    <color name="gaming_card">#0F3460</color>
+    <color name="gaming_card_elevated">#162447</color>
+    <color name="galaxy">#2C2E43</color>
+    <color name="galaxy_dark">#1A0B2E</color>
+    <color name="galaxy_darker">#0D0617</color>
+    <color name="galaxy_light">#3F4259</color>
+    
+    <!-- Gaming Accent Gradient Colors (kept for existing components) -->
+    <color name="gradient_start">#FF006E</color>
+    <color name="gradient_end">#8B00FF</color>
+    
+    <!-- Admin Text Colors -->
+    <color name="gaming_text_secondary">#9BA3AF</color>
+</resources>

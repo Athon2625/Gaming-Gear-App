@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp">
+
+    <!-- Reply Indicator -->
+    <View
+        android:id="@+id/replyIndicator"
+        android:layout_width="2dp"
+        android:layout_height="0dp"
+        android:background="@color/neon_cyan"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- User Avatar -->
+    <ImageView
+        android:id="@+id/ivUserAvatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:contentDescription="User Avatar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/replyIndicator" />
+
+    <!-- User Name -->
+    <TextView
+        android:id="@+id/tvUserName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="User Name"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        app:layout_constraintTop_toTopOf="@id/ivUserAvatar"
+        app:layout_constraintStart_toEndOf="@id/ivUserAvatar"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Comment Time -->
+    <TextView
+        android:id="@+id/tvCommentTime"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="25/11/2025 14:30"
+        android:textSize="11sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintTop_toBottomOf="@id/tvUserName"
+        app:layout_constraintStart_toEndOf="@id/ivUserAvatar"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Comment Text -->
+    <TextView
+        android:id="@+id/tvCommentText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="This is a comment"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        app:layout_constraintTop_toBottomOf="@id/ivUserAvatar"
+        app:layout_constraintStart_toStartOf="@id/tvUserName"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Reply Count -->
+    <TextView
+        android:id="@+id/tvReplyCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="2 replies"
+        android:textSize="12sp"
+        android:textColor="@color/neon_cyan"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/tvCommentText"
+        app:layout_constraintStart_toStartOf="@id/tvCommentText" />
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/tvReplyCount"
+        app:layout_constraintStart_toStartOf="@id/tvCommentText">
+
+        <TextView
+            android:id="@+id/tvReply"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reply"
+            android:textSize="12sp"
+            android:textColor="@color/neon_cyan"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground" />
+
+        <TextView
+            android:id="@+id/tvDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Delete"
+            android:textSize="12sp"
+            android:textColor="@color/error"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:visibility="gone"
+            android:background="?attr/selectableItemBackground" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/divider"
+        app:layout_constraintTop_toBottomOf="@id/tvCommentText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
